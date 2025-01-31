@@ -23,35 +23,9 @@ AI4EF is designed to support decision-making in building energy retrofitting and
 
 ---
 
-## Getting Started
-
-To begin using AI4EF, follow the links below to explore the platform and its services:
-- [AI4EF Documentation](#) – Detailed information on each service and how to use them.
-- [Access the Dashboard](#) – Login to the AI4EF platform to get started with energy efficiency analysis.
-- [Training Playground](#) – A guide for data scientists on setting up custom ML models.
-
-### User Roles and Access
-AI4EF caters to different user roles with distinct capabilities. Check out the [User Roles](#) page for more details on what each role can do within the platform.
-
----
-
-## Technologies Used:
-AI4EF is built using a combination of powerful technologies, including **Dagster**, **PyTorch Lightning**, **Optuna**, and more. For a complete list of technologies, check out the [Technologies](#) page.
-
----
-
 ## Join the AI4EF Community
 Get involved with the AI4EF community by sharing your feedback, questions, and contributions. Whether you're a developer, energy professional, or researcher, we welcome your insights.
 
 For more information on the AI4EF platform, its services, and technical documentation, please browse the [AI4EF Wiki](#).
 
 ---
-
-### Documentation Pages:
-- [Overview](#)
-- [Accessing AI4EF](#)
-- [Using MLApp](#)
-- [Training Playground](#)
-- [Data App](#)
-- [Technologies](#)
-- [User Roles](#)
