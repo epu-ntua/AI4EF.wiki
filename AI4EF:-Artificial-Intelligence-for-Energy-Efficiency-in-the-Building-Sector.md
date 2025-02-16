@@ -1,5 +1,3 @@
-# AI4EF: Artificial Intelligence for Energy Efficiency in the Building Sector
-
 ## Overview
 
 **AI4EF** (Artificial Intelligence for Energy Efficiency) is a user-centric platform designed to aid decision-making in building energy retrofitting and efficiency optimization. Leveraging **machine learning (ML)** and **data-driven insights**, AI4EF helps stakeholders model, analyze, and predict **energy consumption, retrofit costs,** and **environmental impacts** of building upgrades.
