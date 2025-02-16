@@ -6,6 +6,10 @@ AI4EF is intended for use by a diverse range of stakeholders, including **govern
 
 This GitHub Wiki serves as a guide to **installing, using, and understanding** the functionalities of AI4EF.
 
+<div style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/8dce5098-bbf8-4e49-8c31-e7daf929a1a7" width="400" alt="AI4EF System Architecture">
+  <p><strong>Figure:</strong> AI4EF System Architecture</p>
+</div>
 ---
 
 ## 1. Getting Started
@@ -36,8 +40,12 @@ docker-compose up --build
 
 #### Access the Web App
 
-Open your browser and go to: [http://localhost:8000](http://localhost:8000)
+Open your browser and go to: [http://localhost:3000](http://localhost:3000)
 
+<div style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/45950182-bd70-45ed-b1ef-54048b7eba45" width="600" alt="AI4EF Homepage">
+  <p><strong>Figure:</strong> AI4EF Homepage</p>
+</div>
 ---
 
 ## 2. Accessing AI4EF
@@ -93,6 +101,10 @@ Upon submitting the form, the **backend ML model** processes the data, and the s
 - **Actions for energy class improvement**
 - **Detailed savings and environmental impact calculations**
 
+<div style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/627b7a97-d4a6-43b4-b5c9-676977372b75" width="400" alt="Building Retrofitting">
+  <p><strong>Figure: Building Retrofitting</strong></p>
+</div>
 ---
 
 ## 5. Using the MLApp for Photovoltaic Installation
@@ -119,11 +131,20 @@ If the energy generation value is not provided, the system will predict it based
 - **Reduction in Primary Energy Consumption.**
 - **Financial Savings and Payback Period.**
 
+<div style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/d8687e1e-4259-4af7-99ff-4ff563aaed02" width="400" alt="Photovoltaic Installation Analysis">
+  <p><strong>Figure 3:</strong> Photovoltaic Installation Analysis</p>
+</div>
 ---
 
 ## 6. Using the Training Playground
 
 The **Training Playground** allows **data scientists** to create and optimize **ML models** for energy forecasting.
+
+<div style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/4a712c4e-3965-4330-9885-c1bf7c7350de" width="400" alt="Training Playground Workflow">
+  <p><strong>Figure 4:</strong> Training Playground Workflow</p>
+</div>
 
 ### 6.1 Ingestion
 
@@ -149,6 +170,10 @@ The **Training Playground** allows **data scientists** to create and optimize **
 - **Pipeline Configuration**: Customize parameters via the **Launchpad menu**.
 - **Visualization**: View metadata and **detailed trial results** for optimization.
 
+<div style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/f0d9b3d9-fa19-4256-b8f9-968501e79cd1" width="400" alt="ML Pipeline">
+  <p><strong>Figure: Training Playground asset graph</strong></p>
+</div>
 ---
 
 ## 7. Data App and Enershare Marketplace
